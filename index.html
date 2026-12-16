@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curățare și standardizare de cataloage de produse pentru magazine online mici.">
+  <title>Catalog Curat — curățare de catalog e-commerce</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17211d;
+      background: #f5f7f4;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.55; }
+    main { width: min(920px, calc(100% - 32px)); margin: 48px auto; }
+    .hero, section { background: #fff; border: 1px solid #dfe7e1; border-radius: 16px; padding: 28px; margin-bottom: 18px; }
+    .eyebrow { color: #24744d; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.08; margin: 12px 0; }
+    h2 { margin-top: 0; }
+    .price { font-size: 1.3rem; font-weight: 700; }
+    .button { display: inline-block; margin-top: 8px; padding: 12px 18px; color: #fff; background: #17643f; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .note { color: #52615a; font-size: .94rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 600px; }
+    th, td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #e6ece8; }
+    th { background: #f2f7f3; }
+    code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    footer { color: #52615a; font-size: .9rem; padding: 8px 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="eyebrow">Serviciu-pilot pentru magazine online</div>
+      <h1>Un catalog mai curat. Fără specificații inventate.</h1>
+      <p>Standardizez datele produselor din spreadsheet-ul tău și îți returnez un CSV ordonat, împreună cu un changelog clar.</p>
+      <p class="price">Pilot: 79 lei / până la 10 produse</p>
+      <p>Livrare în 24 de ore după primirea materialelor complete. O rundă de corecturi de formatare este inclusă.</p>
+      <a class="button" href="#contact">Cere un exemplu sau o ofertă</a>
+      <p class="note">„Catalog Curat” este un nume de lucru; verifică disponibilitatea înainte de folosirea publică.</p>
+    </header>
+
+    <section>
+      <h2>Ce primești</h2>
+      <ul>
+        <li>spații, majuscule și denumiri uniformizate după regulile agreate;</li>
+        <li>unități și coloane standardizate conform unui șablon convenit;</li>
+        <li>posibile duplicate semnalate și un changelog al modificărilor;</li>
+        <li>CSV gata de verificat și importat de tine.</li>
+      </ul>
+      <p class="note">Nu inventez caracteristici de produs, nu promit creșteri SEO și nu am nevoie de acces la magazinul tău. Câmpurile neclare sunt marcate pentru confirmare.</p>
+    </section>
+
+    <section>
+      <h2>Exemplu demonstrativ</h2>
+      <p class="note">Date fictive, create doar pentru demonstrație; nu reprezintă un client sau un rezultat comercial.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Înainte (fictiv)</th><th>După (fictiv)</th><th>Regula aplicată</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>lampă birou NEAGRĂ / 12 watt / E-27</code></td>
+              <td><code>Lampă de birou, neagră, 12 W, soclu E27</code></td>
+              <td>Capitalizare și unități uniformizate; doar faptele din sursă.</td>
+            </tr>
+            <tr>
+              <td><code>  Cana ceramica albastra | 350ml  </code></td>
+              <td><code>Cană ceramică, albastră, 350 ml</code></td>
+              <td>Spații și format normalizate; fără completări presupuse.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cum lucrăm</h2>
+      <ol>
+        <li>Trimiți un CSV de exemplu și formatul dorit, fără date personale sau confidențiale.</li>
+        <li>Confirmăm regulile și ce intră în pilot înainte de începerea lucrului.</li>
+        <li>Primești CSV-ul revizuit și changelog-ul în termenul convenit.</li>
+      </ol>
+      <p>Instrumentele AI pot fi folosite pentru drafturi de text, iar rezultatul este verificat față de sursele furnizate. Nu transmit date personale către instrumente AI.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Detaliile de contact vor fi adăugate înainte de acceptarea comenzilor.</p>
+    </section>
+
+    <footer>
+      Pagină demonstrativă. Verifică obligațiile fiscale și de înregistrare aplicabile în România înainte de a accepta comenzi plătite.
+    </footer>
+  </main>
+</body>
+</html>
